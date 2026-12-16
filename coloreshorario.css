@@ -1,0 +1,34 @@
+:root {
+    --fondo: white;
+    --texto: black;
+    --fondo-ipe1: yellow;
+    --fondo-prog: red;
+    --fondo-bdat: blue;
+    --fondo-sinf:purple; 
+    --fondo-lmsg: green;
+    --fondo-edes: pink;
+    --fondo-ingles: orange;
+    --fondo-fupy: black;
+    --texto-ipe1: black;
+    --texto-edes:white;
+    --texto-fupy: white;
+}
+body { background-color: var(--fondo); color: var(--texto); }
+.ipe1 { background-color: var(--fondo-ipe1); color: var(--texto-ipe1); }
+.prog { background-color: var(--fondo-prog); }
+.bdat { background-color: var(--fondo-bdat); }
+.sinf { background-color: var(--fondo-sinf); }
+.lmsg { background-color: var(--fondo-lmsg); }
+.edes { background-color: var(--fondo-edes); color: var(--texto-edes); }
+.ingles { background-color: var(--fondo-ingles); }
+.fupy { background-color: var(--fondo-fupy); color: var(--texto-fupy); }
+
+.oscuro{
+    --fondo: black;
+    --texto: white;
+    --fondo-fupy: white;
+    --texto-fupy: black;
+    --texto-edes: white;
+    --texto-ipe1: white;
+
+}

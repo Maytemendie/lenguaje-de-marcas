@@ -1,0 +1,19 @@
+:root {
+    --fondo: #fff;
+    --texto: #1f2328;
+    --acento: navy; 
+}
+body {
+        background-color: var(--fondo);
+        color: var(--texto);
+}
+
+a{
+    color: var (--acento); 
+}
+
+.oscuro{
+    --fondo: #111;
+    --Texto: #eee;
+    --acento: #8cf;  
+}
